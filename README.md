@@ -23,3 +23,5 @@ gradle wrapper --gradle-version 8.11.1
 ./gradlew testDebugUnitTest
 ./gradlew assembleDebug
 ```
+
+Foundation CI is configured to run unit tests and assemble a debug APK on pushes to `main`.
